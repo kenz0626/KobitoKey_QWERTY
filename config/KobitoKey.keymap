@@ -8,6 +8,17 @@
 
 &lt { quick-tap-ms = <200>; };
 
+&tb_right_listener {
+    /* 通常時はオートマウスレイヤーへ遷移 */
+    input-processors = <&zip_temp_layer 3 5000>;
+
+    /* スクロールレイヤー<5>が有効なときの挙動 */
+    scroll {
+        layers = <5>;
+        input-processors = <&zip_xy_to_scroll_mapper>;
+    };
+};
+
 / {
     combos {
         compatible = "zmk,combos";
