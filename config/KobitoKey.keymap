@@ -15,7 +15,7 @@
     /* スクロールレイヤー<5>が有効なときの挙動 */
     scroll {
         layers = <5>;
-        input-processors = <&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_y_invert>, <&zip_xy_to_scroll_mapper>;
     };
 };
 
