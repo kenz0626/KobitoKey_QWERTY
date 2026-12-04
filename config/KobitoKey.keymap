@@ -24,6 +24,13 @@
     };
 };
 
+&left_trackball_listener {
+    input-processors = <
+        &zip_xy_to_scroll_mapper
+        &zip_scroll_scaler 1 8
+    >;
+};
+
 / {
     combos {
         compatible = "zmk,combos";
