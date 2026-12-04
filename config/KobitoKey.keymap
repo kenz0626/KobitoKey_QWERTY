@@ -24,11 +24,12 @@
     };
 };
 
-&left_trackball_listener {
-    input-processors = <
-        &zip_xy_to_scroll_mapper
-        &zip_scroll_scaler 1 8
-    >;
+&tb_left_listener {
+    /* 左トラボを常時2Dスクロール（縦・横）にする */
+    input-processors =
+        <&zip_xy_to_scroll_mapper>,
+        <&zip_scroll_transform (INPUT_TRANSFORM_Y_INVERT)>,
+        <&zip_scroll_scaler 1 8>;
 };
 
 / {
