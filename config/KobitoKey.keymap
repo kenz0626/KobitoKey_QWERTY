@@ -26,6 +26,7 @@
 
 &tb_left_listener {
     /* 左トラボを常時2Dスクロール（縦・横）にする */
+
     input-processors =
         <&zip_xy_to_scroll_mapper>,
         <&zip_scroll_transform (INPUT_TRANSFORM_Y_INVERT)>,
@@ -86,10 +87,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W     &kp E        &kp R             &kp T           &kp Y            &kp U                        &lt 5 I      &kp O              &kp P
-&kp A             &kp S     &kp D        &lt 2 F           &kp G           &kp H            &lt 2 J                      &kp K        &kp L              &lt 4 SEMICOLON
-&mt LEFT_SHIFT Z  &kp X     &kp C        &kp V             &kp B           &kp N            &kp M                        &kp COMMA    &kp DOT            &kp SLASH
-&kp LEFT_CONTROL  &kp LALT  &lt 1 SPACE  &kp LEFT_COMMAND  &kp LEFT_SHIFT  &kp RIGHT_SHIFT  &mt RIGHT_COMMAND BACKSPACE  &lt 1 ENTER  &kp RIGHT_COMMAND  &kp RIGHT_SHIFT
+&kp Q             &kp W     &kp E        &kp R             &kp T           &kp Y          &kp U                        &lt 5 I      &kp O              &kp P
+&kp A             &kp S     &kp D        &lt 2 F           &kp G           &kp H          &lt 2 J                      &kp K        &kp L              &lt 4 SEMICOLON
+&mt LEFT_SHIFT Z  &kp X     &kp C        &kp V             &kp B           &kp N          &kp M                        &kp COMMA    &kp DOT            &mt RIGHT_SHIFT SLASH
+&kp LEFT_CONTROL  &kp LALT  &lt 1 SPACE  &kp LEFT_COMMAND  &kp LEFT_SHIFT  &kp RIGHT_ALT  &mt RIGHT_COMMAND BACKSPACE  &lt 1 ENTER  &kp RIGHT_COMMAND  &kp RIGHT_CONTROL
             >;
         };
 
