@@ -11,11 +11,9 @@
 
 &tb_right_listener {
     /* 通常時はオートマウスレイヤーへ遷移 */
-
-    input-processors = <&zip_temp_layer 3 5000>;
+    input-processors = <&zip_temp_layer 3 600>;
 
     /* スクロールレイヤー<5>が有効なときの挙動 */
-
     scroll {
         layers = <5>;
         input-processors =
@@ -27,7 +25,6 @@
 
 &tb_left_listener {
     /* 左トラボを常時2Dスクロール（縦・横）にする */
-
     input-processors =
         <&zip_xy_to_scroll_mapper>,
         <&zip_scroll_transform (INPUT_TRANSFORM_Y_INVERT)>,
