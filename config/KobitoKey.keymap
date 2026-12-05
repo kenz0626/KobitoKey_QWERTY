@@ -133,10 +133,10 @@
 
         scroll {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &kp LA(LG(LEFT_ARROW))  &trans  &kp LA(LG(RIGHT_ARROW))  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans                   &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans                   &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans                   &trans
+&trans  &trans  &trans  &trans  &trans  &kp LA(LG(LEFT_ARROW))  &kp LG(LEFT_ARROW)  &trans  &kp LG(RIGHT_ARROW)  &kp LA(LG(RIGHT_ARROW))
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans              &trans  &trans               &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans              &trans  &trans               &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans              &trans  &trans               &trans
             >;
         };
     };
