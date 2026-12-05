@@ -89,7 +89,7 @@
         default_layer {
             bindings = <
 &kp Q             &kp W     &kp E        &kp R             &kp T           &kp Y          &kp U         &lt 5 I                      &kp O              &kp P
-&kp A             &kp S     &kp D        &lt 3 F           &kp G           &kp H          &lt 3 J       &kp K                        &kp L              &lt 4 SEMICOLON
+&kp A             &kp S     &kp D        &lt 5 F           &kp G           &kp H          &lt 5 J       &kp K                        &kp L              &lt 5 SEMICOLON
 &mt LEFT_SHIFT Z  &kp X     &kp C        &kp V             &kp B           &kp N          &kp M         &kp COMMA                    &kp DOT            &mt RIGHT_SHIFT SLASH
 &kp LEFT_CONTROL  &kp LALT  &lt 1 SPACE  &kp LEFT_COMMAND  &kp LEFT_SHIFT  &kp RIGHT_ALT  &lt 1 RETURN  &mt RIGHT_COMMAND BACKSPACE  &kp RIGHT_COMMAND  &kp RIGHT_CONTROL
             >;
@@ -104,21 +104,21 @@
             >;
         };
 
-        mouse {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &mkp MB1  &trans  &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans
-            >;
-        };
-
         arrow-function {
             bindings = <
 &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6         &kp F7          &kp F8          &kp F9           &kp F10
 &trans  &trans  &trans  &trans  &trans  &kp PAGE_UP    &kp HOME        &kp UP_ARROW    &kp END          &kp F11
 &trans  &trans  &trans  &trans  &trans  &kp PAGE_DOWN  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp F12
 &trans  &trans  &trans  &trans  &trans  &trans         &trans          &trans          &trans           &trans
+            >;
+        };
+
+        mouse {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans  &mkp MB1  &trans  &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans
             >;
         };
 
