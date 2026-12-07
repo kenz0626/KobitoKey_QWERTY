@@ -88,19 +88,19 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W     &kp E           &kp R        &kp T             &kp Y                        &kp U         &lt 5 I        &kp O              &kp P
-&kp A             &kp S     &kp D           &lt 2 F      &kp G             &kp H                        &lt 2 J       &kp K          &kp L              &lt 4 SEMICOLON
-&mt LEFT_SHIFT Z  &kp X     &kp C           &kp V        &kp B             &kp N                        &kp M         &kp COMMA      &kp DOT            &mt RIGHT_SHIFT SLASH
-&kp LEFT_CONTROL  &kp LALT  &kp LEFT_SHIFT  &lt 1 SPACE  &kp LEFT_COMMAND  &mt RIGHT_COMMAND BACKSPACE  &lt 1 RETURN  &kp RIGHT_ALT  &kp RIGHT_COMMAND  &kp RIGHT_CONTROL
+&kp Q             &kp W     &kp E        &kp R             &kp T           &kp Y          &kp U                        &lt 5 I       &kp O              &kp P
+&kp A             &kp S     &kp D        &lt 2 F           &kp G           &kp H          &lt 2 J                      &kp K         &kp L              &lt 4 SEMICOLON
+&mt LEFT_SHIFT Z  &kp X     &kp C        &kp V             &kp B           &kp N          &kp M                        &kp COMMA     &kp DOT            &mt RIGHT_SHIFT SLASH
+&kp LEFT_CONTROL  &kp LALT  &lt 1 SPACE  &kp LEFT_COMMAND  &kp LEFT_SHIFT  &kp RIGHT_ALT  &mt RIGHT_COMMAND BACKSPACE  &lt 1 RETURN  &kp RIGHT_COMMAND  &kp RIGHT_CONTROL
             >;
         };
 
         number-symbol {
             bindings = <
-&kp ASTERISK          &kp N7        &kp N8          &kp N9        &kp PLUS        &kp EXCLAMATION       &kp AMPERSAND          &kp DOLLAR   &kp MINUS    &kp EQUAL
-&kp SLASH             &kp N4        &kp N5          &kp N6        &kp MINUS       &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LCTRL    &kp PERCENT  &kp ASTERISK
-&mt LEFT_SHIFT EQUAL  &kp NUMBER_1  &kp NUMBER_2    &kp NUMBER_3  &kp COLON       &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp AT_SIGN  &kp HASH     &kp NON_US_BACKSLASH
-&kp PERIOD            &kp N0        &kp LANGUAGE_2  &trans        &kp LANGUAGE_1  &kp DELETE            &trans                 &trans       &trans       &trans
+&kp ASTERISK          &kp N7        &kp N8          &kp N9          &kp PLUS   &kp EXCLAMATION       &kp AMPERSAND          &kp DOLLAR   &kp MINUS    &kp EQUAL
+&kp SLASH             &kp N4        &kp N5          &kp N6          &kp MINUS  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LCTRL    &kp PERCENT  &kp ASTERISK
+&mt LEFT_SHIFT EQUAL  &kp NUMBER_1  &kp NUMBER_2    &kp NUMBER_3    &kp COLON  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp AT_SIGN  &kp HASH     &kp NON_US_BACKSLASH
+&kp PERIOD            &kp N0        &kp LANGUAGE_2  &kp LANGUAGE_1  &trans     &trans                &kp DELETE             &trans       &trans       &trans
             >;
         };
 
@@ -137,15 +137,6 @@
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans              &trans  &trans               &trans
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans              &trans  &trans               &trans
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans              &trans  &trans               &trans
-            >;
-        };
-
-        layer_6 {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
     };
