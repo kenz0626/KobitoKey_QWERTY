@@ -18,7 +18,7 @@
 &tb_right_listener {
     /* 通常時はオートマウスレイヤーへ遷移 */
 
-    input-processors = <&zip_temp_layer 3 300>;
+    input-processors = <&zip_temp_layer 3 600>;
 
     /* スクロールレイヤー<5>が有効なときの挙動 */
 
